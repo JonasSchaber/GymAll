@@ -1,7 +1,7 @@
 url: https://jonas-nextcloud.duckdns.org/login?redirect_url=/apps/dashboard/
-status: up
-code: 200
-responseTime: 688
-lastUpdated: 2026-12-12T12:09:58.166Z
+status: down
+code: 502
+responseTime: 382
+lastUpdated: 2026-12-13T08:08:14.553Z
 startTime: 2026-04-18T19:27:47.045Z
 generator: Upptime <https://github.com/upptime/upptime>
